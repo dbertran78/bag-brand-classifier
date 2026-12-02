@@ -1,8 +1,17 @@
 import traceback
 import streamlit as st
-from fastai.vision.all import *
+#from fastai.vision.all import *
 
 st.title("Chanel, Chloé ou Gucci ?")
+
+try:
+    import torch, pickle
+    from fastai.vision.all import *
+    torch.load('export.pkl', map_location='cpu', pickle_module=pickle, weights_only=False)
+    st.success("torch.load worked")
+except BaseException:
+    st.code(traceback.format_exc())
+    st.stop()
 
 @st.cache_resource
 def load():
