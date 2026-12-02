@@ -1,3 +1,4 @@
+import traceback
 import streamlit as st
 from fastai.vision.all import *
 
