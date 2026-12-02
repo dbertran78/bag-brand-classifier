@@ -1,2 +1,4 @@
 streamlit
 fastai==2.8.12
+fastcore==2.2.44
+torch==2.11.0
